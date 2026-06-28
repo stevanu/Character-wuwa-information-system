@@ -35,7 +35,7 @@ function App() {
     <button
       key={char.id}
       onClick={() => setSelectedCharacter(char)}
-      className={`relative flex-shrink-0  w-25 h-25 lg:w-20 lg:h-20 rounded-2xl bg-gradient-to-br from-slate-800/80 to-slate-900/80 border-2 transition-all duration-200 flex flex-col items-center justify-center backdrop-blur-sm hover:scale-105 ${
+      className={`relative flex-shrink-0  w-25 h-25 lg:w-20 lg:h-20 rounded-full bg-gradient-to-br from-slate-800/80 to-slate-900/80 border-2 transition-all duration-200 flex flex-col items-center justify-center backdrop-blur-sm hover:scale-105 ${
         selectedCharacter.id === char.id
           ? "border-cyan-400 shadow-[0_0_12px_cyan]"
           : "border-white/20"
