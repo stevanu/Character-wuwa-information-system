@@ -6,7 +6,7 @@ export const characters = [
     version: "v3.3 Phase 2",
     element: "Fusion",
     weaponType: "Rectifier",
-    imageUrl: `images/characters/denia.jpg`,
+    imageUrl: `images/characters/denia.avif`,
     stats: {
       hp: 16240,
       atk: 2180,
@@ -39,7 +39,7 @@ export const characters = [
     version: "v3.3 Phase 1",
     element: "Glacio",
     weaponType: "Sword",
-    Url: "https://genshin-impact.fandom.com/wiki/Hiyuki",
+    imageUrl: `images/characters/hiyuki.avif`,
     stats: {
       hp: 15870,
       atk: 2117,
@@ -73,6 +73,8 @@ export const characters = [
     version: "v3.2",
     element: "Spectro",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/phoebe.webp`,
+
     stats: {
       hp: 15320,
       atk: 2045,
@@ -105,6 +107,7 @@ export const characters = [
     version: "v3.2",
     element: "Aero",
     weaponType: "Gauntlets",
+    imageUrl: `images/characters/sigrika.avif`,
     stats: {
       hp: 17120,
       atk: 1980,
@@ -137,6 +140,7 @@ export const characters = [
     version: "v3.1",
     element: "Spectro",
     weaponType: "Gauntlets",
+    imageUrl: `images/characters/luuk.avif`,
     stats: {
       hp: 16580,
       atk: 2150,
@@ -169,6 +173,7 @@ export const characters = [
     version: "v3.1",
     element: "Fusion",
     weaponType: "Sword",
+    imageUrl: `images/characters/aemeath.avif`,
     stats: {
       hp: 16110,
       atk: 2220,
@@ -201,6 +206,7 @@ export const characters = [
     version: "v3.0",
     element: "Fusion",
     weaponType: "Broadblade",
+    imageUrl: `images/characters/mornye.avif`,
     stats: {
       hp: 18230,
       atk: 1890,
@@ -233,6 +239,7 @@ export const characters = [
     version: "v3.0",
     element: "Spectro",
     weaponType: "Pistols",
+    imageUrl: `images/characters/lynae.avif`,
     stats: {
       hp: 15480,
       atk: 2080,
@@ -265,6 +272,7 @@ export const characters = [
     version: "v2.8",
     element: "Havoc",
     weaponType: "Broadblade",
+    imageUrl: `images/characters/chisa.avif`,
     stats: {
       hp: 17450,
       atk: 1930,
@@ -297,6 +305,7 @@ export const characters = [
     version: "v2.7",
     element: "Glacio",
     weaponType: "Sword",
+    imageUrl: `images/characters/galbrena.avif`,
     stats: {
       hp: 16020,
       atk: 2140,
@@ -328,6 +337,7 @@ export const characters = [
     version: "v2.7",
     element: "Havoc",
     weaponType: "Broadblade",
+    imageUrl: `images/characters/qiuyuan.avif`,
     stats: {
       hp: 17780,
       atk: 1850,
@@ -360,6 +370,7 @@ export const characters = [
     version: "v2.6",
     element: "Electro",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/augusta.avif`,
     stats: {
       hp: 15190,
       atk: 2030,
@@ -392,6 +403,7 @@ export const characters = [
     version: "v2.6",
     element: "Aero",
     weaponType: "Gauntlets",
+    imageUrl: `images/characters/iuno.avif`,
     stats: {
       hp: 16890,
       atk: 1960,
@@ -421,6 +433,7 @@ export const characters = [
     version: "v2.5",
     element: "Havoc",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/phrolova.webp`,
     stats: {
       hp: 15660,
       atk: 2100,
@@ -453,6 +466,7 @@ export const characters = [
     version: "v2.5",
     element: "Havoc",
     weaponType: "Sword",
+    imageUrl: `images/characters/cantarella.webp`,
     stats: {
       hp: 16340,
       atk: 2070,
@@ -485,6 +499,7 @@ export const characters = [
     version: "v2.0",
     element: "Havoc",
     weaponType: "Gauntlets",
+    imageUrl: `images/characters/roccia.webp`,
     stats: {
       hp: 17210,
       atk: 1910,
@@ -516,6 +531,7 @@ export const characters = [
     version: "v2.0",
     element: "Glacio",
     weaponType: "Pistols",
+    imageUrl: `images/characters/carlotta.webp`,
     stats: {
       hp: 15720,
       atk: 2160,
@@ -548,6 +564,7 @@ export const characters = [
     version: "v1.4",
     element: "Havoc",
     weaponType: "Sword",
+    imageUrl: `images/characters/camellya.webp`,
     stats: {
       hp: 16280,
       atk: 2120,
@@ -580,6 +597,7 @@ export const characters = [
     version: "v1.3",
     element: "Spectro",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/shorekeeper.webp`,
     stats: {
       hp: 14980,
       atk: 2000,
@@ -612,6 +630,7 @@ export const characters = [
     version: "v1.2",
     element: "Electro",
     weaponType: "Gauntlets",
+    imageUrl: `images/characters/xiangli-yao.webp`,
     stats: {
       hp: 16670,
       atk: 2010,
@@ -644,6 +663,7 @@ export const characters = [
     version: "v1.2",
     element: "Glacio",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/zhezhi.webp`,
     stats: {
       hp: 15550,
       atk: 2060,
@@ -676,6 +696,7 @@ export const characters = [
     version: "v1.1",
     element: "Fusion",
     weaponType: "Sword",
+    imageUrl: `images/characters/changli.webp`,
     stats: {
       hp: 16050,
       atk: 2190,
@@ -705,6 +726,7 @@ export const characters = [
     version: "v1.1",
     element: "Spectro",
     weaponType: "Broadblade",
+    imageUrl: `images/characters/jinhsi.webp`,
     stats: {
       hp: 17320,
       atk: 1870,
@@ -737,6 +759,7 @@ export const characters = [
     version: "v1.0",
     element: "Electro",
     weaponType: "Rectifier",
+    imageUrl: `images/characters/yinlin.webp`,
     stats: {
       hp: 15240,
       atk: 2020,
@@ -769,6 +792,7 @@ export const characters = [
     version: "v1.0",
     element: "Aero",
     weaponType: "Broadblade",
+    imageUrl: `images/characters/jiyan.webp`,
     stats: {
       hp: 17650,
       atk: 1880,

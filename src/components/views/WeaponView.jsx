@@ -21,7 +21,7 @@ export const WeaponView = ({ weapon }) => (
         <p className="text-xs text-white/50">Rank {weapon.rank}</p>
       </div>
     </div>
-    <div className="bg-black/30 p-3 rounded-xl border border-white/10 max-h-48 overflow-y-auto custom-scroll">
+    <div className="bg-black/30 p-3  rounded-xl border border-white/10 max-h-48 overflow-y-auto custom-scroll">
       <p className="text-xs leading-relaxed text-gray-300">
         {weapon.description}
       </p>

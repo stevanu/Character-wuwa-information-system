@@ -35,19 +35,30 @@ function App() {
     <button
       key={char.id}
       onClick={() => setSelectedCharacter(char)}
-      className={`relative flex-shrink-0  w-12 h-12 lg:w-14 lg:h-14 rounded-2xl bg-gradient-to-br from-slate-800/80 to-slate-900/80 border-2 transition-all duration-200 flex flex-col items-center justify-center backdrop-blur-sm hover:scale-105 ${
+      className={`relative flex-shrink-0  w-25 h-25 lg:w-20 lg:h-20 rounded-2xl bg-gradient-to-br from-slate-800/80 to-slate-900/80 border-2 transition-all duration-200 flex flex-col items-center justify-center backdrop-blur-sm hover:scale-105 ${
         selectedCharacter.id === char.id
           ? "border-cyan-400 shadow-[0_0_12px_cyan]"
           : "border-white/20"
       }`}
     >
-      <span className="text-lg font-bold">{char.name[0]}</span>
+      <img
+        src={char.imageUrl}
+        alt={char.name}
+        className="w-full h-full object-cover object-top rounded-2xl"
+      />
       <span className="text-[8px] absolute bottom-1 text-white/60">
         {char.element[0]}
       </span>
       {selectedCharacter.id === char.id && (
         <div className="absolute -top-1 -right-1 w-3 h-3 bg-cyan-400 rounded-full animate-pulse" />
       )}
+      <span
+        className={`text-[10px] lg:text-xs font-medium transition-colors ${
+          selectedCharacter.id === char.id ? "text-cyan-300" : "text-white/80"
+        }`}
+      >
+        {char.name.split(" ")[0]}
+      </span>
     </button>
   ));
 
@@ -61,7 +72,7 @@ function App() {
         transition={{ duration: 0.4 }}
         className="relative z-10 flex flex-col items-center"
       >
-        <div className="w-44 h-44 lg:w-64 lg:h-64 rounded-full overflow-hidden border-2 border-cyan-400/50 shadow-2xl bg-gradient-to-tr from-slate-800/60 to-cyan-900/40">
+        <div className="w-84 h-68 lg:w-64 lg:h-69 rounded-3xl overflow-hidden border-2 border-cyan-400/50 shadow-2xl bg-gradient-to-tr from-slate-800/60 to-cyan-900/40">
           {selectedCharacter.imageUrl ? (
             <img
               src={selectedCharacter.imageUrl}
@@ -81,7 +92,7 @@ function App() {
           </span>
         </div> */}
         {/* Main Profile Characters*/}
-        <div className="mt-6 text-center bg-black/30 backdrop-blur px-6 py-2 rounded-full border border-cyan-400/40">
+        <div className="mt-6 text-center bg-black/30 backdrop-blur px-6 py-2 rounded-2xl border border-cyan-400/40">
           <p className="text-2xl font-bold tracking-wider">
             {selectedCharacter.name}
           </p>
